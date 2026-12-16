@@ -2054,7 +2054,7 @@ function drawCornerCurl(ctx, w, h) {
   ctx.restore();
 }
 
-// HEADER: gradient + sticker with page title overlay
+// HEADER: gradient + sticker
 function drawHeader(ctx, w, hH, pageTitle) {
   // Gradient background — matches cover: purple top → green middle → orange bottom
   var g=ctx.createLinearGradient(0,0,0,hH);
@@ -2068,24 +2068,7 @@ function drawHeader(ctx, w, hH, pageTitle) {
     if (tW > w * 0.80) { tW = w * 0.80; tH = tW / imgAspect; }
     var sx = (w - tW) / 2, sy = (hH - tH) / 2;
     ctx.drawImage(stickerImg, sx, sy, tW, tH);
-    // Overlay page title in midnight blue on the white pill area of the sticker
-    // The white pills sit roughly in the lower 55% of the sticker image
-    if (pageTitle) {
-      ctx.save();
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillStyle = '#14346e';
-      // Size to fit inside the white pill — scale down for longer titles
-      var maxTitleW = tW * 0.52;
-      var titleSz = Math.floor(tH * 0.14);
-      ctx.font = '900 ' + titleSz + 'px "Hold",sans-serif';
-      while (ctx.measureText(pageTitle).width > maxTitleW && titleSz > 8) {
-        titleSz--;
-        ctx.font = '900 ' + titleSz + 'px "Hold",sans-serif';
-      }
-      // Position over the lower white pill area
-      ctx.fillText(pageTitle, sx + tW / 2, sy + tH * 0.68);
-      ctx.restore();
-    }
+    // No page-title overlay: the sticker's own "Clarence / Gets a Bargain" pills stand alone.
   }
 }
 
