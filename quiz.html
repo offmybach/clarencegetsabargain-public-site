@@ -15,7 +15,7 @@ body{font-family:'Inter',sans-serif;background:var(--blue);min-height:100vh;disp
 
 /* HEADER */
 .site-header{width:100%;max-width:700px;display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
-.site-header a{color:rgba(255,255,255,.7);text-decoration:none;font-size:.8rem;font-weight:600;letter-spacing:1px}
+.site-header a{color:rgba(255,255,255,.88);text-decoration:none;font-size:.8rem;font-weight:600;letter-spacing:1px}
 .site-header a:hover{color:#fff}
 .brand{font-family:'Hold',sans-serif;color:#fff;font-size:1.1rem}
 
@@ -30,7 +30,7 @@ body{font-family:'Inter',sans-serif;background:var(--blue);min-height:100vh;disp
 #intro .sub{font-size:1rem;color:#666;margin-bottom:8px;line-height:1.6}
 #intro .age-tag{display:inline-block;background:var(--cream);border:2px dashed var(--orange);padding:6px 16px;border-radius:50px;font-size:.75rem;font-weight:700;color:var(--blue);letter-spacing:1px;margin-bottom:32px}
 .scissors{font-size:.9rem;margin-right:4px}
-.start-btn{background:var(--orange);color:#fff;border:none;padding:18px 48px;border-radius:50px;font-family:'Hold',sans-serif;font-size:1.2rem;cursor:pointer;transition:all .3s;box-shadow:0 6px 20px rgba(255,107,43,.35)}
+.start-btn{background:#c2410c;color:#fff;border:none;padding:18px 48px;border-radius:50px;font-family:'Hold',sans-serif;font-size:1.2rem;cursor:pointer;transition:all .3s;box-shadow:0 6px 20px rgba(255,107,43,.35)}
 .start-btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(255,107,43,.5)}
 
 /* PROGRESS */
@@ -114,10 +114,11 @@ body{font-family:'Inter',sans-serif;background:var(--blue);min-height:100vh;disp
 </style>
 </head>
 <body>
-<div class="site-header">
+<header class="site-header">
   <a href="/">← Back to Clarence Gets a Bargain</a>
   <span class="brand">Clarence Gets a Bargain</span>
-</div>
+</header>
+<main id="main">
 
 <div class="card">
 
@@ -177,6 +178,7 @@ body{font-family:'Inter',sans-serif;background:var(--blue);min-height:100vh;disp
   </div>
 
 </div>
+</main>
 
 <script>
 const questions = [
@@ -388,7 +390,7 @@ function shareScore(){
   else{navigator.clipboard.writeText(text).then(()=>alert('Score copied to clipboard! Paste it anywhere. 📋'));}
 }
 </script>
-<p class="privacy-note" style="text-align:center;font-size:.78rem;color:#6b6252;margin:18px auto 22px;padding:0 16px;font-family:sans-serif">Nothing your kid types or answers here leaves this device. <a href="privacy.html" style="color:#0054a6">Privacy policy</a></p>
+<footer><p class="privacy-note" style="text-align:center;font-size:.8rem;color:#2b2b2b;background:#f5ecd7;max-width:520px;margin:18px auto 22px;padding:10px 16px;border-radius:10px;font-family:sans-serif">Nothing your kid types or answers here leaves this device. <a href="privacy.html" style="color:#0054a6;text-decoration:underline;font-weight:700">Privacy policy</a></p></footer>
 <style>@media print{.privacy-note{display:none!important}}</style>
 </body>
 </html>

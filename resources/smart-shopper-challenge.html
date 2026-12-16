@@ -298,5 +298,7 @@ function toggleLang(){
 }
 (function(){var d=new Date();var pd=document.getElementById("printDate");if(pd)pd.textContent=d.toLocaleDateString("en-US",{year:"numeric",month:"short",day:"numeric"});})();
 </script>
+<script>/* KEY EVENT: quiz finished. Score only, nothing the kid typed. */
+(function(){var o=window.showResults;if(typeof o!=='function')return;window.showResults=function(){o.apply(this,arguments);try{var sc=typeof getScore==='function'?getScore():null;if(typeof gtag==='function')gtag('event','quiz_complete',{quiz_name:'smart_shopper_challenge',score:sc});}catch(e){}};})();</script>
 </body>
 </html>

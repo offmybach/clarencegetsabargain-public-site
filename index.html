@@ -38,7 +38,7 @@
 <style>
 @font-face{font-family:'Hold';src:url('fonts/Hold.woff2') format('woff2'),url('fonts/Hold.woff') format('woff'),url('fonts/Hold.otf') format('opentype');font-weight:normal;font-style:normal;font-display:swap}
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--purple:#4a1a6b;--dpurple:#2d0f42;--orange:#ff6b2b;--gold:#ffd700;--cream:#FAF3E0;--blue:#0054a6;--seablue:#14346e;--midnight:#14346e;--ltblue:#4fc3f7;--red:#d32f2f;--green:#2e7d32;--darkbg:#0f0520;--lavender:#c8a2e0;--ltlav:#d8bce8}
+:root{--purple:#4a1a6b;--dpurple:#2d0f42;--orange:#ff6b2b;--orange-ink:#b93d0b;--orange-btn:#c2410c;--gold:#ffd700;--cream:#FAF3E0;--blue:#0054a6;--seablue:#14346e;--midnight:#14346e;--ltblue:#4fc3f7;--red:#d32f2f;--green:#2e7d32;--darkbg:#0f0520;--lavender:#c8a2e0;--ltlav:#d8bce8}
 html{scroll-behavior:smooth}
 body{font-family:'Hold','Nunito',sans-serif;background:linear-gradient(180deg,#b3d4e8 0%,#d4e8f5 30%,#eaf3f9 60%,#f7fafe 85%,#fcfdfe 100%);color:#0054a6;overflow-x:hidden;min-height:100vh}
 .particles{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden}
@@ -64,15 +64,15 @@ body{font-family:'Hold','Nunito',sans-serif;background:linear-gradient(180deg,#b
 .piggy-bank::after{content:'';position:absolute;top:8px;right:-4px;width:10px;height:8px;background:#ff85a2;border-radius:50%;border:1px solid #e75480}
 .piggy-bank .slot{position:absolute;top:2px;left:50%;transform:translateX(-50%);width:10px;height:2px;background:#c04070;border-radius:2px}
 /* Small coupon particle — dashed border with scissors */
-.coupon-tag{display:inline-flex;align-items:center;gap:2px;padding:4px 8px;border:2px dashed rgba(255,107,43,.7);border-radius:5px;background:rgba(255,255,255,.08);color:var(--orange);font-family:'Hold',sans-serif;font-size:.5rem;letter-spacing:.5px;backdrop-filter:blur(2px)}
+.coupon-tag{display:inline-flex;align-items:center;gap:2px;padding:4px 8px;border:2px dashed rgba(255,107,43,.7);border-radius:5px;background:rgba(255,255,255,.08);color:var(--orange-ink);font-family:'Hold',sans-serif;font-size:.5rem;letter-spacing:.5px;backdrop-filter:blur(2px)}
 .coupon-tag .sci{font-size:.65rem;transform:rotate(-30deg);display:inline-block}
 nav{position:sticky;top:0;z-index:1000;background:rgba(250,243,224,.96);backdrop-filter:blur(20px);padding:14px 40px;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #14346e;transition:.3s}
 nav.scrolled{padding:10px 40px;background:rgba(250,243,224,.98);box-shadow:0 4px 20px rgba(26,58,92,.15)}
 nav .logo{font-family:'Hold',sans-serif;font-size:1.3rem;color:#14346e}
 nav .links{display:flex;align-items:center;gap:8px}
 nav .links a{color:#14346e;text-decoration:none;font-weight:700;font-size:.9rem;padding:8px 16px;border-radius:20px;transition:.3s}
-nav .links a:hover{color:#ff6b2b;background:rgba(255,107,43,.08)}
-nav .links a.cta-nav{background:var(--orange);color:#fff;font-family:'Hold',sans-serif;padding:10px 24px}
+nav .links a:hover{color:#b93d0b;background:rgba(255,107,43,.08)}
+nav .links a.cta-nav{background:var(--orange-btn);color:#fff;font-family:'Hold',sans-serif;padding:10px 24px}
 nav .links a.cta-nav:hover{background:#ff5500;transform:scale(1.05)}
 .hero{position:relative;padding:60px 30px 50px;text-align:center;overflow:hidden;min-height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .hero-bg{position:absolute;inset:0;background:linear-gradient(to bottom,#4a1a6b 0%,#6a2d8e 15%,#2e7d32 45%,#228B22 55%,#F57C00 85%,#ff6b2b 100%);z-index:0}
@@ -89,8 +89,8 @@ nav .links a.cta-nav:hover{background:#ff5500;transform:scale(1.05)}
 .stats{display:flex;justify-content:center;gap:50px;flex-wrap:wrap;animation:fadeIn .8s ease-out .75s both}
 .stat{text-align:center}.stat .num{font-family:'Hold',sans-serif;font-size:clamp(2rem,5vw,3.2rem);color:var(--gold);line-height:1}.stat .label{font-size:.8rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:2px;margin-top:4px}
 .hero-cta{margin-top:40px;animation:fadeIn .8s ease-out .9s both}
-.hero-cta a{display:inline-block;padding:16px 48px;background:var(--orange);color:#fff;font-family:'Hold',sans-serif;font-size:1.1rem;text-decoration:none;border-radius:40px;transition:.3s;box-shadow:0 4px 20px rgba(255,107,43,.4)}
-.hero-cta a:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 8px 35px rgba(255,107,43,.6)}
+.hero-cta > a{display:inline-block;padding:16px 48px;background:var(--orange-btn);color:#fff;font-family:'Hold',sans-serif;font-size:1.1rem;text-decoration:none;border-radius:40px;transition:.3s;box-shadow:0 4px 20px rgba(255,107,43,.4)}
+.hero-cta > a:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 8px 35px rgba(255,107,43,.6)}
 .banner{background:linear-gradient(90deg,var(--orange),#ff3d00,var(--gold));padding:14px 0;overflow:hidden}
 .banner-track{display:flex;animation:scrollBanner 30s linear infinite;width:max-content}
 .banner-track:hover{animation-play-state:paused}
@@ -103,7 +103,7 @@ nav .links a.cta-nav:hover{background:#ff5500;transform:scale(1.05)}
 .upload-row{display:flex;justify-content:center;gap:30px;margin-top:30px;flex-wrap:wrap}
 .cover-upload img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:none;border-radius:11px}
 .cover-upload input{display:none}
-.section-label{font-family:'Hold',sans-serif;font-size:.75rem;color:var(--orange);letter-spacing:4px;text-transform:uppercase;margin-bottom:12px}
+.section-label{font-family:'Hold',sans-serif;font-size:.75rem;color:var(--orange-ink);letter-spacing:4px;text-transform:uppercase;margin-bottom:12px}
 .buy-btns{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
 .buy-btn{padding:16px 40px;border:none;border-radius:40px;font-family:'Hold',sans-serif;font-size:1.05rem;cursor:pointer;transition:all .3s cubic-bezier(.4,0,.2,1);text-decoration:none;display:inline-block;position:relative;overflow:hidden}
 .buy-btn:hover{transform:translateY(-4px) scale(1.04)}
@@ -207,11 +207,11 @@ nav .links a.cta-nav{padding:8px 16px;font-size:.78rem}
 .footer-text h3{font-family:'Hold',sans-serif;font-size:1.4rem;color:#FFB74D;margin-bottom:12px}
 .footer-text p{font-size:1.05rem;line-height:1.7;margin-bottom:16px;color:#fff;font-weight:600}
 .footer-text h4{font-family:'Hold',sans-serif;font-size:1.1rem;color:#FFB74D;margin-bottom:8px}
-.footer-bottom{text-align:center;margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:.85rem;color:rgba(255,255,255,.5)}
-.footer-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;text-align:left;max-width:1000px;margin:0 auto 28px;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.12)}
-.footer-nav-col h5{font-family:'Hold',sans-serif;font-size:.95rem;color:#FFB74D;margin-bottom:10px;letter-spacing:.02em}
+.footer-bottom{text-align:center;margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:.85rem;color:rgba(255,255,255,.72)}
+.footer-nav{position:static;z-index:auto;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0 0 22px;justify-content:normal;align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;text-align:left;max-width:1000px;margin:0 auto 28px;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.12)}
+.footer-nav-col h3{font-family:'Hold',sans-serif;font-size:.95rem;color:#FFB74D;margin:0 0 10px;letter-spacing:.02em}
 .footer-nav-col a{display:block;color:rgba(255,255,255,.72);text-decoration:none;font-size:.86rem;line-height:1.9;transition:color .2s}
-.footer-nav-col a:hover{color:#ff6b2b}
+.footer-nav-col a:hover{color:#FFB74D}
 @media(max-width:600px){.footer-nav{text-align:center;gap:22px}}
 
 /* === MAGAZINE SECTION on cream bg === */
@@ -220,7 +220,7 @@ nav .links a.cta-nav{padding:8px 16px;font-size:.78rem}
 .mag-section .hint{color:#0054a6;margin-bottom:30px;font-size:.85rem;letter-spacing:1px}
 .mag-btn{padding:10px 24px;background:rgba(26,58,92,.08);border:1px solid #14346e;color:#14346e;border-radius:25px;font-family:'Hold',sans-serif;font-size:.85rem;cursor:pointer;transition:.3s;letter-spacing:1px}
 .mag-btn:hover{background:#14346e;color:#fff}
-.page-indicator{color:#888;margin-top:12px;font-size:.85rem;letter-spacing:1px;font-weight:700}
+.page-indicator{color:#666;margin-top:12px;font-size:.85rem;letter-spacing:1px;font-weight:700}
 .mag-btn-read{background:#ff6b2b!important;color:#fff!important;border-color:#ff6b2b!important}
 .mag-btn-read:hover{background:#ff5500!important;color:#fff!important}
 #magReader{display:none;position:fixed;inset:0;z-index:10050;background:rgba(10,18,40,.94);backdrop-filter:blur(4px);padding:24px;overflow:auto;align-items:center;justify-content:center;gap:14px}
@@ -236,18 +236,18 @@ nav .links a.cta-nav{padding:8px 16px;font-size:.78rem}
 .cover-upload{width:220px;height:170px;border:3px dashed #14346e;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:.3s;position:relative;overflow:hidden;background:rgba(26,58,92,.03)}
 .cover-upload:hover{border-color:#ff6b2b;background:rgba(255,107,43,.05);transform:translateY(-3px)}
 .cover-upload .icon{font-size:1.8rem;margin-bottom:4px;color:#14346e}
-.cover-upload .text{font-size:.65rem;color:#888}
+.cover-upload .text{font-size:.65rem;color:#666}
 
 /* === COVER SHOWCASE + LIGHTBOX === */
 .cover-showcase{padding:60px 20px;text-align:center;background:linear-gradient(135deg,#f5ecd7 0%,#fff9f0 100%)}
-.cover-showcase-label{font-family:'Hold',sans-serif;font-size:.7rem;letter-spacing:3px;text-transform:uppercase;color:#ff6b2b;margin-bottom:8px}
+.cover-showcase-label{font-family:'Hold',sans-serif;font-size:.7rem;letter-spacing:3px;text-transform:uppercase;color:#b93d0b;margin-bottom:8px}
 .cover-showcase>h2{font-family:'Hold',sans-serif;color:#14346e;font-size:clamp(1.5rem,3.5vw,2.2rem);margin-bottom:36px}
 .cover-pair{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;align-items:flex-start}
 .cover-card{position:relative;cursor:zoom-in;transition:transform .25s,box-shadow .25s;text-align:center}
 .cover-card:hover{transform:translateY(-6px)}
 .cover-card img{width:270px;max-width:min(85vw,360px);border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.24);display:block;margin:0 auto;background:#eee}
 .cover-card-label{margin-top:14px;font-family:'Hold',sans-serif;font-size:.75rem;color:#666;letter-spacing:1.5px;text-transform:uppercase}
-.cover-card-label span{color:#ff6b2b;margin-left:6px}
+.cover-card-label span{color:#b93d0b;margin-left:6px}
 .cover-card-badge{position:absolute;top:-12px;right:-12px;background:#ff6b2b;color:#fff;font-family:'Hold',sans-serif;font-size:.6rem;letter-spacing:1.5px;padding:6px 12px;border-radius:20px;text-transform:uppercase;box-shadow:0 3px 10px rgba(255,107,43,.4)}
 /* Lightbox */
 .cvr-lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9999;align-items:center;justify-content:center;cursor:zoom-out}
@@ -262,7 +262,7 @@ nav .links a.cta-nav{padding:8px 16px;font-size:.78rem}
 .particles{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden;opacity:.35}
 
 /* === SKIP NAV (Accessibility) === */
-.skip-nav{position:absolute;top:-100px;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;padding:12px 24px;border-radius:0 0 8px 8px;font-weight:700;z-index:9999;transition:top .2s}
+.skip-nav{position:absolute;top:-100px;left:50%;transform:translateX(-50%);background:var(--orange-btn);color:#fff;padding:12px 24px;border-radius:0 0 8px 8px;font-weight:700;z-index:9999;transition:top .2s}
 .skip-nav:focus{top:0}
 
 /* === ENHANCED NAV === */
@@ -288,11 +288,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
 /* === STATS COUNTER ROW === */
 .stats-row{display:flex;justify-content:center;gap:clamp(30px,6vw,70px);flex-wrap:wrap;padding:50px 20px;background:rgba(255,255,255,.5);backdrop-filter:blur(6px)}
 .stat-item{text-align:center}
-.stat-item .stat-num{font-family:'Hold',sans-serif;font-size:clamp(2rem,5vw,3.2rem);color:var(--orange);line-height:1}
+.stat-item .stat-num{font-family:'Hold',sans-serif;font-size:clamp(2rem,5vw,3.2rem);color:var(--orange-ink);line-height:1}
 .stat-item .stat-label{font-size:.8rem;color:#0054a6;text-transform:uppercase;letter-spacing:2px;margin-top:6px;font-weight:700}
 
 /* === EMAIL SIGNUP === */
-.email-signup{background:linear-gradient(135deg,var(--orange) 0%,#ff3d00 100%);padding:50px 20px;text-align:center}
+.email-signup{background:linear-gradient(135deg,#c2410c 0%,#a83a00 100%);padding:50px 20px;text-align:center}
 .email-signup h3{font-family:'Hold',sans-serif;color:#fff;font-size:clamp(1.3rem,3vw,1.8rem);margin-bottom:8px}
 .email-signup p{color:rgba(255,255,255,.85);margin-bottom:24px;font-size:.95rem}
 .email-form{display:flex;justify-content:center;gap:0;max-width:480px;margin:0 auto}
@@ -311,7 +311,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 
 /* === STANDARDS ALIGNMENT GRID === */
 .standards-section{background:#fff;padding:80px 20px;text-align:center}
-.standards-section .section-tag{font-family:'Hold',sans-serif;font-size:.75rem;color:#ff6b2b;letter-spacing:4px;text-transform:uppercase;margin-bottom:12px}
+.standards-section .section-tag{font-family:'Hold',sans-serif;font-size:.75rem;color:#b93d0b;letter-spacing:4px;text-transform:uppercase;margin-bottom:12px}
 .standards-section h2{font-family:'Hold',sans-serif;color:#14346e;font-size:clamp(1.5rem,3.5vw,2.2rem);margin-bottom:8px}
 .standards-section .section-sub{color:#0054a6;font-size:.95rem;margin-bottom:40px;max-width:700px;margin-left:auto;margin-right:auto}
 .standards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0;max-width:960px;margin:0 auto;border:2px solid #e0e0e0;border-radius:12px;overflow:hidden}
@@ -319,13 +319,13 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .std-cell:nth-child(even){background:#f8f9fa}
 .std-header{background:#14346e!important;color:#fff;font-family:'Hold',sans-serif;font-size:.85rem;letter-spacing:1px;padding:14px 20px}
 .std-concept{font-family:'Hold',sans-serif;color:#14346e;font-size:.95rem;margin-bottom:6px}
-.std-pages{font-size:.8rem;color:#888;margin-bottom:8px}
+.std-pages{font-size:.8rem;color:#666;margin-bottom:8px}
 .std-badges{display:flex;flex-wrap:wrap;gap:6px}
 .std-badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:.7rem;font-weight:700;letter-spacing:.5px}
 .std-badge.jumpstart{background:#e3f2fd;color:#1565c0}
 .std-badge.ccss{background:#fce4ec;color:#c62828}
 .std-badge.cee{background:#e8f5e9;color:#2e7d32}
-.std-badge.fdic{background:#fff3e0;color:#e65100}
+.std-badge.fdic{background:#fff3e0;color:#a83a00}
 .std-badge.nfec{background:#f3e5f5;color:#6a1b9a}
 
 /* === BOOK METADATA / CREDENTIALS BAR === */
@@ -342,7 +342,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 
 /* === DOWNLOADABLE RESOURCES (Program in a Box) === */
 .resources-section{background:#FAF3E0;padding:70px 20px;text-align:center}
-.resources-section .section-tag{font-family:'Hold',sans-serif;font-size:.85rem;color:#ff6b2b;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+.resources-section .section-tag{font-family:'Hold',sans-serif;font-size:.85rem;color:#b93d0b;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
 .resources-section h2{font-family:'Hold',sans-serif;color:#14346e;font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:12px}
 .resources-section .section-sub{color:#0054a6;font-size:1.05rem;margin-bottom:40px;font-weight:600;max-width:800px;margin-left:auto;margin-right:auto;line-height:1.6}
 .resource-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;max-width:1100px;margin:0 auto}
@@ -352,7 +352,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .resource-card .rc-free{display:inline-flex;align-items:center;justify-content:center;width:60px;height:60px;background:#d32f2f;color:#fff;font-family:'Hold',sans-serif;font-size:0.9rem;border-radius:50%;margin-bottom:16px;letter-spacing:1px;clip-path:polygon(50% 0%,61% 16%,80% 9%,82% 27%,100% 31%,91% 48%,100% 66%,83% 73%,83% 91%,63% 85%,50% 100%,37% 85%,17% 91%,17% 73%,0% 66%,9% 48%,0% 31%,18% 27%,20% 9%,39% 16%);box-shadow:0 4px 10px rgba(211,47,47,0.4)}
 .resource-card h3{font-family:'Hold',sans-serif;font-weight:700;color:#14346e;font-size:1.3rem;margin-bottom:12px;line-height:1.2}
 .resource-card p{font-family:'Lato',sans-serif;font-size:0.95rem;color:#0054a6;line-height:1.6;margin-bottom:24px;font-weight:700}
-.resource-card .rc-btn{display:inline-block;padding:14px 30px;background:#ff6b2b;color:#fff;font-family:'Hold',sans-serif;font-size:0.95rem;text-decoration:none;border-radius:40px;transition:.3s;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(255,107,43,0.4)}
+.resource-card .rc-btn{display:inline-block;padding:14px 30px;background:#c2410c;color:#fff;font-family:'Hold',sans-serif;font-size:0.95rem;text-decoration:none;border-radius:40px;transition:.3s;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(255,107,43,0.4)}
 .resource-card .rc-btn:hover{transform:scale(1.05);background:#ff5500;box-shadow:0 6px 20px rgba(255,107,43,0.6)}
 
 /* === INSTITUTIONAL ORDERING === */
@@ -447,7 +447,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 
 /* === 6 CONCEPTS SECTION === */
 .concepts-section{padding:76px 20px;background:linear-gradient(180deg,#fef9f0,#fffdf8);text-align:center}
-.concepts-section>.section-tag{color:#ff6b2b;font-family:'Hold',sans-serif;font-size:.7rem;letter-spacing:4px;text-transform:uppercase;margin-bottom:12px}
+.concepts-section>.section-tag{color:#b93d0b;font-family:'Hold',sans-serif;font-size:.7rem;letter-spacing:4px;text-transform:uppercase;margin-bottom:12px}
 .concepts-section>h2{font-family:'Hold',sans-serif;color:#0054a6;font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:10px}
 .concepts-section>.section-sub{color:#14346e;font-size:.95rem;max-width:640px;margin:0 auto 44px;line-height:1.7}
 .concepts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:960px;margin:0 auto}
@@ -458,11 +458,11 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .concept-icon{font-size:2.4rem;margin-bottom:14px;display:block;line-height:1}
 .concept-card h3{font-family:'Hold',sans-serif;color:#0054a6;font-size:1.05rem;margin-bottom:8px}
 .concept-card p{font-size:.82rem;color:#14346e;line-height:1.65;margin-bottom:14px}
-.concept-pages{display:inline-block;background:#fff3e0;color:#e65100;font-family:'Hold',sans-serif;font-size:.68rem;padding:3px 12px;border-radius:20px;letter-spacing:.5px}
+.concept-pages{display:inline-block;background:#fff3e0;color:#a83a00;font-family:'Hold',sans-serif;font-size:.68rem;padding:3px 12px;border-radius:20px;letter-spacing:.5px}
 
 /* === DIFFERENCE SECTION — VS THE OTHER MONEY BOOKS === */
 .difference-section{padding:84px 20px;background:#f5ecd7;text-align:center}
-.difference-section>.section-tag{color:#ff6b2b;font-family:'Hold',sans-serif;font-size:.7rem;letter-spacing:4px;text-transform:uppercase;margin-bottom:12px}
+.difference-section>.section-tag{color:#b93d0b;font-family:'Hold',sans-serif;font-size:.7rem;letter-spacing:4px;text-transform:uppercase;margin-bottom:12px}
 .difference-section>h2{font-family:'Hold',sans-serif;color:#0054a6;font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:26px;line-height:1.15}
 .diff-statement{max-width:720px;margin:0 auto 48px;color:#14346e;font-size:1.02rem;line-height:1.85;text-align:left}
 .diff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1060px;margin:0 auto 44px;align-items:stretch}
@@ -503,9 +503,9 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .moment-scene{text-align:left;background:#fff;border-radius:24px;padding:42px 36px;border:3px dashed #ff6b2b;box-shadow:0 14px 44px rgba(0,84,166,.1)}
 .moment-scene p{font-size:1.05rem;line-height:1.85;color:#14346e;margin-bottom:18px}
 .moment-scene .moment-action{font-size:1.4rem;color:#0054a6;text-align:center;margin:26px 0;font-family:'Hold',sans-serif}
-.moment-scene .moment-payoff{font-size:1.25rem;color:#e65100;text-align:center;margin:28px 0;font-family:'Hold',sans-serif;line-height:1.45;padding:16px 8px;border-top:2px dashed rgba(255,107,43,.25);border-bottom:2px dashed rgba(255,107,43,.25)}
+.moment-scene .moment-payoff{font-size:1.25rem;color:#a83a00;text-align:center;margin:28px 0;font-family:'Hold',sans-serif;line-height:1.45;padding:16px 8px;border-top:2px dashed rgba(255,107,43,.25);border-bottom:2px dashed rgba(255,107,43,.25)}
 .moment-scene .moment-kicker{text-align:center;font-family:'Hold',sans-serif;font-size:1.6rem;color:#0054a6;margin-top:34px;margin-bottom:0}
-.moment-cta{display:inline-block;margin-top:40px;padding:20px 48px;background:linear-gradient(135deg,#ff6b2b,#ff3d00);color:#fff;font-family:'Hold',sans-serif;font-size:1.05rem;text-decoration:none;border-radius:50px;box-shadow:0 10px 32px rgba(255,107,43,.4);transition:transform .3s,box-shadow .3s;letter-spacing:.5px}
+.moment-cta{display:inline-block;margin-top:40px;padding:20px 48px;background:linear-gradient(135deg,#c2410c,#a83a00);color:#fff;font-family:'Hold',sans-serif;font-size:1.05rem;text-decoration:none;border-radius:50px;box-shadow:0 10px 32px rgba(255,107,43,.4);transition:transform .3s,box-shadow .3s;letter-spacing:.5px}
 .moment-cta:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 16px 44px rgba(255,107,43,.6)}
 @media(max-width:480px){.moment-scene{padding:32px 22px}.moment-scene p{font-size:.98rem}.moment-scene .moment-action{font-size:1.2rem}.moment-scene .moment-payoff{font-size:1.05rem}.moment-scene .moment-kicker{font-size:1.35rem}}
 
@@ -540,24 +540,24 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 /* === FEEDBACK / REVIEW SUBMISSION === */
 .feedback-section{background:#f5ecd7;padding:70px 20px;text-align:center}
 .feedback-inner{max-width:640px;margin:0 auto}
-.feedback-section .section-tag{font-family:'Hold',sans-serif;font-size:.85rem;color:#ff6b2b;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+.feedback-section .section-tag{font-family:'Hold',sans-serif;font-size:.85rem;color:#b93d0b;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
 .feedback-section h2{font-family:'Hold',sans-serif;color:#0054a6;font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:12px;line-height:1.15}
 .feedback-sub{color:#0054a6;font-size:1rem;margin-bottom:32px;line-height:1.6;font-weight:600}
 .feedback-form{background:#fff;border:3px dashed #ff6b2b;border-radius:18px;padding:32px 28px;text-align:left;box-shadow:0 8px 24px rgba(0,0,0,.08)}
 .ff-row{margin-bottom:18px}
 .ff-label{display:block;font-family:'Hold',sans-serif;font-size:.8rem;color:#0054a6;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
-.ff-opt{font-size:.72rem;color:#888;text-transform:none;letter-spacing:0;font-family:'Lato',sans-serif;font-weight:400}
+.ff-opt{font-size:.72rem;color:#666;text-transform:none;letter-spacing:0;font-family:'Lato',sans-serif;font-weight:400}
 .feedback-form input[type="text"],.feedback-form input[type="email"],.feedback-form textarea{width:100%;font-family:'Lato',sans-serif;font-size:1rem;padding:12px 14px;border:2px solid #e8d9b8;border-radius:10px;background:#fffdf7;color:var(--midnight);transition:border-color .2s;box-sizing:border-box}
 .feedback-form input[type="text"]:focus,.feedback-form input[type="email"]:focus,.feedback-form textarea:focus{outline:none;border-color:#ff6b2b}
 .feedback-form textarea{resize:vertical;min-height:120px;line-height:1.5;font-family:'Lato',sans-serif}
 .ff-stars{display:inline-flex;flex-direction:row-reverse;gap:4px;position:relative}
 .ff-stars input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
 .ff-stars label{cursor:pointer;font-size:2rem;color:#ddd;transition:color .15s;line-height:1;user-select:none}
-.ff-stars label:hover,.ff-stars label:hover ~ label,.ff-stars input:checked ~ label{color:#ff6b2b}
+.ff-stars label:hover,.ff-stars label:hover ~ label,.ff-stars input:checked ~ label{color:#b93d0b}
 .ff-stars input:focus-visible + label{outline:2px solid #0054a6;outline-offset:2px;border-radius:4px}
-.ff-submit{display:inline-block;margin-top:6px;font-family:'Hold',sans-serif;font-size:.95rem;background:#ff6b2b;color:#fff;border:none;padding:14px 36px;border-radius:50px;cursor:pointer;letter-spacing:1px;box-shadow:0 4px 14px rgba(255,107,43,.35);transition:transform .2s,box-shadow .2s}
+.ff-submit{display:inline-block;margin-top:6px;font-family:'Hold',sans-serif;font-size:.95rem;background:#c2410c;color:#fff;border:none;padding:14px 36px;border-radius:50px;cursor:pointer;letter-spacing:1px;box-shadow:0 4px 14px rgba(255,107,43,.35);transition:transform .2s,box-shadow .2s}
 .ff-submit:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(255,107,43,.45)}
-.ff-privacy{margin-top:14px;font-size:.75rem;color:#888;line-height:1.5}
+.ff-privacy{margin-top:14px;font-size:.75rem;color:#666;line-height:1.5}
 .ff-thanks{display:none;background:#0054a6;color:#fff;border-radius:14px;padding:22px 20px;margin-top:16px;font-family:'Hold',sans-serif;text-align:center}
 .ff-thanks.show{display:block}
 .ff-thanks-icon{font-size:1.8rem;margin-bottom:6px}
@@ -566,6 +566,24 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .ff-submit:disabled{opacity:.6;cursor:wait;transform:none;box-shadow:0 4px 14px rgba(255,107,43,.2)}
 @media(max-width:600px){.feedback-form{padding:24px 18px}.ff-stars label{font-size:1.7rem}}
 
+.cta-ship{display:block;font-size:.72em;opacity:.92;letter-spacing:.3px;margin-top:2px}
+.hero-terms{margin-top:10px;font-size:.85rem;font-weight:700;color:#14346e;background:rgba(255,255,255,.92);display:inline-block;padding:5px 14px;border-radius:20px}
+.hero-terms a{color:#0054a6;text-decoration:underline}
+.hero-routes{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.hero-routes a{font-family:'Hold',sans-serif;font-size:.9rem;color:#14346e;background:#fff;border:2px dashed #14346e;border-radius:12px;padding:8px 16px;text-decoration:none}
+.hero-routes a:hover{background:#f5ecd7}
+.t-kind{display:inline-block;font-size:.66rem;letter-spacing:1.5px;text-transform:uppercase;color:#14346e;background:#ffe066;border-radius:10px;padding:2px 9px;margin:10px 0 6px;font-weight:700}
+/* === MOTION: honor reduced-motion + manual pause (WCAG 2.2.2 / 2.3.3) === */
+.banner-wrap{position:relative}
+.motion-toggle{position:absolute;right:8px;top:50%;transform:translateY(-50%);z-index:2;background:#14346e;color:#fff;border:2px solid #fff;border-radius:20px;padding:4px 12px;font-family:'Hold',sans-serif;font-size:.72rem;letter-spacing:1px;cursor:pointer}
+.motion-paused .particles{display:none}
+.motion-paused .banner-track{animation-play-state:paused}
+@media (prefers-reduced-motion: reduce){
+  .particles{display:none}
+  .banner-track{animation:none}
+  .motion-toggle{display:none}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -894,7 +912,8 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
   <div class="subtitle">Don&rsquo;t tell them. They&rsquo;re laughing too hard to notice.</div>
   <div class="read-along-note">&#128214; A funny read-along for kids and grown-ups. The story gets them laughing. The money conversation follows.</div>
   <div class="author">Written &amp; Illustrated by Jonathan Bach</div>
-  <div class="hero-cta"><a href="https://buy.stripe.com/8x25kDf3v4JQcOR5pW3Ru00" target="_blank" rel="noopener">Get the Book &mdash; $19.99</a></div>
+  <div class="hero-cta"><a href="https://buy.stripe.com/8x25kDf3v4JQcOR5pW3Ru00" target="_blank" rel="noopener">Get the Book &mdash; $19.99<span class="cta-ship">+ $5.99 shipping</span></a><div class="hero-terms">Hardbound &bull; Ships from us &bull; <a href="#guarantee">30-day returns</a></div></div>
+  <div class="hero-routes"><a href="#magazine">Parent? Peek inside first &rarr;</a><a href="educator-toolkit.html">Teacher? Free lesson toolkit &rarr;</a></div>
   <div class="hero-trust">
     <span>Endorsed by Maryann Milewski Moskal (30+ Yrs, K&ndash;5) &bull; Wally Luckeydoo Ed.D. (2026 Jump$tart Award)</span>
     <span class="ht-sep">&bull;</span>
@@ -906,7 +925,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
   </div>
 </section>
 
-<div class="banner" aria-hidden="true"><div class="banner-track"><span>KID LIT IS A HIT! &bull; KID FIN IS A WIN! &bull;</span><span>EDUTAINMENT AT ITS FINEST &bull; STORY FIRST. MONEY SMARTS SNEAK IN. &bull;</span><span>KID LIT IS A HIT! &bull; KID FIN IS A WIN! &bull;</span><span>EDUTAINMENT AT ITS FINEST &bull; STORY FIRST. MONEY SMARTS SNEAK IN. &bull;</span><span>KID LIT IS A HIT! &bull; KID FIN IS A WIN! &bull;</span><span>EDUTAINMENT AT ITS FINEST &bull; STORY FIRST. MONEY SMARTS SNEAK IN. &bull;</span></div></div>
+<div class="banner-wrap"><div class="banner" aria-hidden="true"><div class="banner-track"><span>KID LIT IS A HIT! &bull; KID FIN IS A WIN! &bull;</span><span>EDUTAINMENT AT ITS FINEST &bull; STORY FIRST. MONEY SMARTS SNEAK IN. &bull;</span><span>KID LIT IS A HIT! &bull; KID FIN IS A WIN! &bull;</span><span>EDUTAINMENT AT ITS FINEST &bull; STORY FIRST. MONEY SMARTS SNEAK IN. &bull;</span><span>KID LIT IS A HIT! &bull; KID FIN IS A WIN! &bull;</span><span>EDUTAINMENT AT ITS FINEST &bull; STORY FIRST. MONEY SMARTS SNEAK IN. &bull;</span></div></div><button type="button" class="motion-toggle" id="motionToggle" aria-pressed="false">Pause motion</button></div>
 
 <div class="stats-row reveal">
   <div class="stat-item"><div class="stat-num" data-target="36">36</div><div class="stat-label">Pages</div></div>
@@ -923,14 +942,14 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     <p style="font-family:'Hold',sans-serif;font-size:clamp(.95rem,2vw,1.1rem);color:#14346e;line-height:1.8;margin-bottom:22px">I just took a different fork in the road.</p>
     <p style="font-family:'Hold',sans-serif;font-size:clamp(.95rem,2vw,1.1rem);color:#14346e;line-height:1.8;margin-bottom:22px">Before a kid ever saves a dollar or invests one, they spend one. That&rsquo;s the skill <em>Clarence Gets a Bargain</em> teaches &mdash; the one they&rsquo;ll use this week: how to spend it wisely. Read the ad. Compare the prices. Spot the markdown. Hand over the coupon. Pay the tax. Keep the receipt.</p>
     <p style="font-family:'Hold',sans-serif;font-size:clamp(.95rem,2vw,1.1rem);color:#14346e;line-height:1.8;margin-bottom:30px">The whole trip from &ldquo;I want it&rdquo; to &ldquo;Is it worth it?&rdquo; The lesson is baked in. No workbook to buy. No activities to complete. The 21-term glossary is already in the back. Just a story a kid finishes because they want to know how it ends.</p>
-    <p style="font-family:'Hold',sans-serif;font-size:clamp(1rem,2.2vw,1.2rem);color:#ff6b2b;font-style:italic;margin:0">Any book can teach a kid to save. The hard part is teaching them to spend.</p>
+    <p style="font-family:'Hold',sans-serif;font-size:clamp(1rem,2.2vw,1.2rem);color:#b93d0b;font-style:italic;margin:0">Any book can teach a kid to save. The hard part is teaching them to spend.</p>
   </div>
 </section>
 
 <!-- The "Oh yeah" recall payoff -->
 <section class="reveal" style="padding:56px 24px;text-align:center">
   <div style="max-width:840px;margin:0 auto;background:#f5ecd7;border:3px dashed #0054a6;border-radius:20px;padding:40px 30px 36px">
-    <div style="font-family:'Hold',sans-serif;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:#ff6b2b;margin-bottom:12px">The Payoff Comes Later</div>
+    <div style="font-family:'Hold',sans-serif;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:#b93d0b;margin-bottom:12px">The Payoff Comes Later</div>
     <h2 style="font-family:'Hold',sans-serif;font-size:clamp(1.5rem,4vw,2.3rem);color:#0054a6;line-height:1.25;margin:0 auto 14px;max-width:720px">It Clicks Later &mdash; In a Real Store.</h2>
     <p style="font-family:'Hold',sans-serif;font-size:clamp(.98rem,2.1vw,1.15rem);color:#14346e;line-height:1.7;max-width:680px;margin:0 auto 26px">You read it today. It pays off months &mdash; even years &mdash; from now, when your kid hits a real money moment and the book fires back:</p>
     <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;max-width:800px;margin:0 auto 26px">
@@ -938,7 +957,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
       <span style="background:#fff;border:2.5px dashed #14346e;border-radius:14px;padding:14px 20px;font-family:'Hold',sans-serif;font-size:clamp(.95rem,2vw,1.12rem);color:#14346e;font-style:italic;line-height:1.35;flex:1 1 240px;max-width:340px">&#128161; &ldquo;Wait &mdash; is the newer one really better? Clarence checked.&rdquo;</span>
       <span style="background:#fff;border:2.5px dashed #14346e;border-radius:14px;padding:14px 20px;font-family:'Hold',sans-serif;font-size:clamp(.95rem,2vw,1.12rem);color:#14346e;font-style:italic;line-height:1.35;flex:1 1 240px;max-width:340px">&#128161; &ldquo;The sticker price isn&rsquo;t what you pay &mdash; there&rsquo;s tax. Clarence&rsquo;s mom warned him.&rdquo;</span>
     </div>
-    <p style="font-family:'Hold',sans-serif;font-size:clamp(1rem,2.2vw,1.2rem);color:#ff6b2b;font-style:italic;margin:0 auto;max-width:640px">Recognition first. Then the habit. That&rsquo;s the book doing its job when you&rsquo;re not even in the room.</p>
+    <p style="font-family:'Hold',sans-serif;font-size:clamp(1rem,2.2vw,1.2rem);color:#b93d0b;font-style:italic;margin:0 auto;max-width:640px">Recognition first. Then the habit. That&rsquo;s the book doing its job when you&rsquo;re not even in the room.</p>
   </div>
 </section>
 
@@ -949,7 +968,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     <div class="coupon-card reveal" role="button" tabindex="0" onclick="document.getElementById('magazine').scrollIntoView({behavior:'smooth'})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('magazine').scrollIntoView({behavior:'smooth'});}">
       <span class="coupon-scissor">&#9986;</span>
       <h3>BOGO: Buy the Story, Get the Lessons FREE!</h3>
-      <p>About the Adventure</p>
+      <p>One book. Free lesson plans included.</p>
     </div>
     <div class="coupon-card reveal reveal-delay-1" role="button" tabindex="0" onclick="document.getElementById('magazine').scrollIntoView({behavior:'smooth'})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('magazine').scrollIntoView({behavior:'smooth'});}">
       <span class="coupon-scissor">&#9986;</span>
@@ -991,9 +1010,9 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 <!-- Reader Quote -->
 <section class="asset-section reveal">
   <div style="max-width:700px;margin:0 auto;background:#f5ecd7;border:3px dashed #ff6b2b;border-radius:18px;padding:40px 44px;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.08);position:relative">
-    <span style="position:absolute;top:-16px;left:24px;font-size:1.3rem;background:#f5ecd7;padding:0 8px;color:#ff6b2b">✂</span>
+    <span style="position:absolute;top:-16px;left:24px;font-size:1.3rem;background:#f5ecd7;padding:0 8px;color:#b93d0b">✂</span>
     <p style="font-family:'Hold',sans-serif;font-size:clamp(1rem,2vw,1.25rem);color:#0054a6;line-height:1.6;margin:0 0 24px">&ldquo;Characters are adorable. Lessons are spread throughout adventure in such a sweet way. It certainly doesn&rsquo;t feel like a text book but the glossary is an awesome resource. Well done, Mr. Bach!&rdquo;</p>
-    <div style="font-family:'Hold',sans-serif;font-size:1rem;font-weight:700;color:#ff6b2b">Melanie</div>
+    <div style="font-family:'Hold',sans-serif;font-size:1rem;font-weight:700;color:#b93d0b">Melanie</div>
     <div style="font-size:.85rem;color:#555;margin-top:4px">Certified Financial Planner</div>
   </div>
 </section>
@@ -1003,7 +1022,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
   <h2 class="reveal">Flip Through Clarence&rsquo;s Coupon Book!</h2>
   <p class="hint reveal" id="magHint">Click to open &bull; Flip pages by clicking left/right &bull; Arrow keys work &bull; Hit <strong>Read Full Size</strong> to read the pages up close</p>
   <div id="magCanvasWrap"><canvas id="magCanvas" role="img" aria-label="Interactive 3D flipbook preview of Clarence Gets a Bargain — accessible page list below"></canvas></div>
-  <div id="magMobileScroll" aria-label="Magazine pages"></div>
+  <div id="magMobileScroll" role="group" aria-label="Magazine pages"></div>
   <div class="mag-controls"><button class="mag-btn" id="btnOpen">Open</button><button class="mag-btn" id="btnPrev">&larr; Prev</button><button class="mag-btn" id="btnNext">Next &rarr;</button><button class="mag-btn" id="btnClose">Close</button><button class="mag-btn mag-btn-read" id="btnRead">&#128214; Read Full Size</button></div>
   <div class="page-indicator" id="pageIndicator"></div>
   <div class="upload-row">
@@ -1027,7 +1046,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
       <p>Your kid just did real-world math at a register. For fun. Because it mattered to them.</p>
       <p class="moment-kicker">That is what this book does.</p>
     </div>
-    <a href="#buy" class="moment-cta">Get the Book &mdash; $19.99</a>
+    <a href="#buy" class="moment-cta">Get the Book &mdash; $19.99<span class="cta-ship">+ $5.99 shipping</span></a>
   </div>
 </section>
 
@@ -1059,13 +1078,13 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     </div>
   </div>
   <div class="buy-btns reveal">
-    <a class="buy-btn amazon" style="background:#ff6b2b; box-shadow:0 4px 20px rgba(255,107,43,.4);" href="https://buy.stripe.com/8x25kDf3v4JQcOR5pW3Ru00" target="_blank" rel="noopener">Buy Now &mdash; $19.99</a>
+    <a class="buy-btn amazon" style="background:#c2410c; box-shadow:0 4px 20px rgba(255,107,43,.4);" href="https://buy.stripe.com/8x25kDf3v4JQcOR5pW3Ru00" target="_blank" rel="noopener">Buy Now &mdash; $19.99<span class="cta-ship">+ $5.99 shipping</span></a>
   </div>
-  <div class="guarantee-badge reveal">
+  <div class="guarantee-badge reveal" id="guarantee">
     <div class="gb-icon">&#128737;&#65039;</div>
     <div>
       <div class="gb-title">30-Day Love-It-or-Return-It Promise</div>
-      <div class="gb-sub">If it doesn&rsquo;t make your kid laugh AND learn, send it back. No questions, no hard feelings.</div>
+      <div class="gb-sub">If it doesn&rsquo;t make your kid laugh AND learn, send it back. No questions, no hard feelings. To start a return, email <a href="mailto:orders@clarencegetsabargain.com?subject=Return" style="color:#ffe066">orders@clarencegetsabargain.com</a> within 30 days of delivery.</div>
     </div>
   </div>
 </section>
@@ -1073,6 +1092,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 <section class="testimonials-strip">
   <div class="t-header reveal">
     <div class="section-tag">Real Readers. Real Reactions.</div>
+    <p style="color:rgba(255,255,255,.78);font-size:.82rem;margin-top:6px">Early reviews and educator endorsements, collected directly. Each card says which is which.</p>
     <h2>They Didn&rsquo;t Expect to Love a Money Book.</h2>
     <p style="color:rgba(255,255,255,.75);font-size:.92rem;margin-top:10px"><a href="#feedback" style="color:#ffe066;text-decoration:underline">Read it? Add your review &rarr;</a></p>
   </div>
@@ -1081,35 +1101,35 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
       <span class="t-avatar">&#9878;&#65039;</span>
       <div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
       <p class="t-quote">&ldquo;I appreciated that the money concepts are worked into the story in a way that feels natural. It does not feel like a lesson or a homework assignment.&rdquo;</p>
-      <div class="t-author">Pam Pereira</div>
+      <div class="t-kind">Parent review</div><div class="t-author">Pam Pereira</div>
       <div class="t-role">Attorney, Former DA &amp; Mediator &bull; Parent of a 2nd Grader</div>
     </div>
     <div class="t-card reveal reveal-delay-1">
       <span class="t-avatar">&#127822;</span>
       <div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
       <p class="t-quote">&ldquo;My students fought over who got to hold the book during read-aloud. Fought. Over a book about money.&rdquo;</p>
-      <div class="t-author">Anonymous Teacher</div>
+      <div class="t-kind">Teacher review</div><div class="t-author">Anonymous Teacher</div>
       <div class="t-role">3rd Grade &bull; NJ Public Schools</div>
     </div>
     <div class="t-card reveal reveal-delay-2">
       <span class="t-avatar">&#127891;</span>
       <div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
       <p class="t-quote">&ldquo;An absolute masterclass in early-stage financial literacy. This book seamlessly bridges the gap between engaging, character-driven storytelling and core economic competencies.&rdquo;</p>
-      <div class="t-author">Maryann Milewski Moskal</div>
+      <div class="t-kind">Educator endorsement</div><div class="t-author">Maryann Milewski Moskal</div>
       <div class="t-role">Veteran Elementary School Educator &bull; 30+ Years Classroom Experience</div>
     </div>
     <div class="t-card reveal reveal-delay-4">
       <span class="t-avatar">&#127942;</span>
       <div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
       <p class="t-quote">&ldquo;I love the hands-on moments like using the coupon at the register and learning why saving money is important. The introduction to 529 accounts is a great way to show how saving for the future works.&rdquo;</p>
-      <div class="t-author">Wally Luckeydoo, Ed.D.</div>
+      <div class="t-kind">Educator endorsement</div><div class="t-author">Wally Luckeydoo, Ed.D.</div>
       <div class="t-role">2026 EIFLE Educator of the Year &bull; 2026 Jump$tart Corey Carlisle Award</div>
     </div>
     <div class="t-card reveal reveal-delay-3">
       <span class="t-avatar">&#129302;</span>
       <div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
       <p class="t-quote">&ldquo;It taught me how to get sales to save money, which made me feel more grown-up and smart.&rdquo;</p>
-      <div class="t-author">Josie K., Age 10</div>
+      <div class="t-kind">Kid review</div><div class="t-author">Josie K., Age 10</div>
       <div class="t-role">Student Reader</div>
     </div>
   </div>
@@ -1186,7 +1206,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
       </ul>
       <p class="trust-closer">Stop teaching money with abstract worksheets. Teach it with a mission.</p>
       <a class="trust-cta" href="resources/educator-preview.html">DOWNLOAD THE EDUCATOR&rsquo;S PREVIEW</a>
-      <p style="font-size:.7rem;color:#888;margin-top:24px;line-height:1.5;text-align:left">
+      <p style="font-size:.7rem;color:#9aa5b1;margin-top:24px;line-height:1.5;text-align:left">
         <sup>1</sup> Whitebread, D. &amp; Bingham, S. (2013). <a href="https://moneyandpensionsservice.org.uk/wp-content/uploads/2021/03/the-money-advice-service-habit-formation-and-learning-in-young-children-may-2013.pdf" rel="noopener" target="_blank" style="color:inherit"><em>Habit Formation and Learning in Young Children.</em></a> Money Advice Service / University of Cambridge.
       </p>
     </div>
@@ -1305,7 +1325,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     </div>
     <div class="anchor-line"></div>
     <div style="text-align:center;margin-top:20px">
-      <button onclick="downloadQuoteCard()" style="background:#ff6b2b;color:#fff;border:none;padding:11px 28px;border-radius:50px;font-family:'Hold',sans-serif;font-size:.85rem;cursor:pointer;transition:all .2s;box-shadow:0 4px 14px rgba(255,107,43,.35)" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">✂ Download as Social Card</button>
+      <button onclick="downloadQuoteCard()" style="background:#c2410c;color:#fff;border:none;padding:11px 28px;border-radius:50px;font-family:'Hold',sans-serif;font-size:.85rem;cursor:pointer;transition:all .2s;box-shadow:0 4px 14px rgba(255,107,43,.35)" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='none'">✂ Download as Social Card</button>
       <a href="review-cards.html" style="display:inline-block;margin-left:12px;padding:11px 24px;border-radius:50px;font-family:'Hold',sans-serif;font-size:.85rem;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.25);transition:all .2s" onmouseover="this.style.background='rgba(255,255,255,.22)'" onmouseout="this.style.background='rgba(255,255,255,.12)'">See All Review Cards →</a>
     </div>
   </div>
@@ -1388,7 +1408,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     <div class="std-cell"><div class="std-pages">pp. 33&ndash;34</div></div>
     <div class="std-cell"><div class="std-badges"><span class="std-badge ccss">CCSS.ELA-L.3.4</span><span class="std-badge jumpstart">Jump$tart: All Topics&dagger;</span></div></div>
   </div>
-  <p style="margin-top:18px;font-size:.78rem;color:#888;text-align:center;font-style:italic;max-width:800px;margin-left:auto;margin-right:auto;line-height:1.6;">
+  <p style="margin-top:18px;font-size:.78rem;color:#666;text-align:center;font-style:italic;max-width:800px;margin-left:auto;margin-right:auto;line-height:1.6;">
     *Jump$tart and CEE topic names reference the <em>2021 National Standards for Personal Financial Education</em>, co-published by the Jump$tart Coalition and Council for Economic Education. CCSS codes reference the Common Core State Standards. FDIC labels reference FDIC Money Smart for Young People.<br>
     Concept-to-standard connections reference the publicly published <em>2021 National Standards for Personal Financial Education</em> and are provided to assist educators in reviewing alignment for their district&rsquo;s specific requirements.<br>
     NFEC badges reference the National Financial Educators Council&rsquo;s Financial Literacy Framework &amp; Standards. Coverage is partial: budgeting and goal-setting map directly to NFEC&rsquo;s 3rd&ndash;5th grade band, income maps to NFEC&rsquo;s 3rd&ndash;5th Income &amp; Careers area, and <em>wants vs. needs</em> maps to NFEC&rsquo;s PK&ndash;2nd grade band rather than 3&ndash;5. NFEC&rsquo;s Career &amp; Entrepreneurship, Credit/Debt/Loans, and Risk Management &amp; Insurance areas are not covered in this book.<br>
@@ -1657,7 +1677,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
   <div class="footer-bottom">
     <nav class="footer-nav" aria-label="Site sections">
       <div class="footer-nav-col">
-        <h5>For parents</h5>
+        <h3>For parents</h3>
         <a href="teaching-kids-about-money.html">Teach Kids About Money, Age by Age</a>
         <a href="spend-or-save-first.html">Spend or Save First?</a>
         <a href="wants-vs-needs.html">Wants vs. Needs</a>
@@ -1667,7 +1687,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
         <a href="resources/grandparents-day-games-print.html">Two Games for Grandparents</a>
       </div>
       <div class="footer-nav-col">
-        <h5>For teachers &amp; librarians</h5>
+        <h3>For teachers &amp; librarians</h3>
         <a href="educator-toolkit.html">Educator Toolkit &mdash; All Six Files</a>
         <a href="free-money-lesson-plans.html">Free Money Lesson Plans, Grades 1&ndash;3</a>
         <a href="resources/educator-preview.html">Educator Preview</a>
@@ -1679,7 +1699,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
         <a href="school-visits.html">Book an Author Visit</a>
       </div>
       <div class="footer-nav-col">
-        <h5>The paperwork people</h5>
+        <h3>The paperwork people</h3>
         <a href="resources/procurement.html">Procurement &amp; PO Terms</a>
         <a href="resources/grant-in-a-box.html">Grant in a Box</a>
         <a href="state-of-the-states.html">State of the States</a>
@@ -1690,12 +1710,12 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     </nav>
     <span style="display:inline-block;margin-bottom:10px">Follow along: <a href="https://www.facebook.com/profile.php?id=61589717578254" rel="me noopener" target="_blank" style="color:rgba(255,255,255,.7);margin:0 8px">Clarence on Facebook</a> &bull; <a href="https://www.linkedin.com/in/jonathan-bach-joat" rel="me noopener" target="_blank" style="color:rgba(255,255,255,.7);margin:0 8px">Jonathan on LinkedIn</a> &bull; <a href="https://www.facebook.com/jonathan.bach.2025/" rel="me noopener" target="_blank" style="color:rgba(255,255,255,.7);margin:0 8px">Jonathan on Facebook</a></span><br>
     &copy; 2026 Jonathan Bach. All rights reserved.
-    <br><span style="font-size:.75rem;color:rgba(255,255,255,.35);margin-top:6px;display:inline-block">#ClarenceGetsABargain &bull; #KidsMoneyBook &bull; #FinancialLiteracyForKids &bull; #EdutainmentAtItsFinest &bull; #MoneyLessonsForKids &bull; #WantsVsNeeds &bull; #SavingSpendingSharing &bull; #TeachKidsMoney &bull; #EducationalPictureBook &bull; #LifeSkillsForKids &bull; #ClassroomReady &bull; #KidsAndMoney</span>
+    <br><span style="font-size:.75rem;color:rgba(255,255,255,.62);margin-top:6px;display:inline-block">#ClarenceGetsABargain &bull; #KidsMoneyBook &bull; #FinancialLiteracyForKids &bull; #EdutainmentAtItsFinest &bull; #MoneyLessonsForKids &bull; #WantsVsNeeds &bull; #SavingSpendingSharing &bull; #TeachKidsMoney &bull; #EducationalPictureBook &bull; #LifeSkillsForKids &bull; #ClassroomReady &bull; #KidsAndMoney</span>
   </div>
 </footer>
 </main>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<!-- three.js now loads on demand: see _cgbMagBoot() -->
 <script>
 var _resourceModalReturnFocus = null;
 // Resource modals load on demand from resources/modal/<id>.html. They used to be
@@ -1782,6 +1802,7 @@ function submitReview(e){
     if (data && data.success) {
       if (thx) thx.classList.add('show');
       form.reset();
+      if (typeof gtag === 'function') gtag('event', 'review_submitted', {rating: ratingEl ? Number(ratingEl.value) : 0});
     } else {
       if (err) {
         err.textContent = (data && data.message) ? data.message : 'Something went wrong. Please try again.';
@@ -1829,6 +1850,7 @@ function submitSignup(e){
     if (data && data.success) {
       btn.textContent = 'Sent!';
       emailEl.value = '';
+      if (typeof gtag === 'function') gtag('event', 'sign_up', {method: 'newsletter'});
       if (status) { status.innerHTML = 'You’re in. Opening your free resources now — or grab them here: <a href="educator-toolkit.html" style="color:#0054a6;font-weight:700">Educator Toolkit →</a>'; status.style.color = '#1a7a3a'; }
       window.open('educator-toolkit.html', '_blank', 'noopener');
     } else {
@@ -1859,14 +1881,36 @@ document.addEventListener('keydown', function(e){
   }
 });
 
+// KEY EVENT: any click through to Stripe checkout counts as begin_checkout,
+// tagged with where on the page it happened (hero, moment, buy section, chat...).
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a[href*="buy.stripe.com"]');
+  if (!a || typeof gtag !== 'function') return;
+  var sec = a.closest('section[id], section[class], div[id]');
+  gtag('event', 'begin_checkout', {
+    currency: 'USD', value: 19.99,
+    items: [{item_id: '979-8-234-07638-0', item_name: 'Clarence Gets a Bargain', price: 19.99, quantity: 1}],
+    link_location: sec ? (sec.id || sec.className.split(' ')[0]) : 'page',
+    transport_type: 'beacon'
+  });
+}, true);
+
 // Preload sticker image
 var stickerImg = new Image();
-var _stickerSrc = 'images/sticker.png';
+var _stickerSrc = 'images/sticker.webp';
 (function(){
 
 // PARTICLES — dollar bills, yellow SALE starbursts, neon-orange stickers, piggy banks, coupon clips
 var pc = document.getElementById('particles');
-for (var i = 0; i < 20; i++) {
+// Motion pause control: remembers the choice; reduced-motion users never get particles built at all.
+(function(){
+  var btn=document.getElementById('motionToggle'), root=document.documentElement;
+  function set(on){root.classList.toggle('motion-paused',on);if(btn){btn.setAttribute('aria-pressed',on?'true':'false');btn.textContent=on?'Play motion':'Pause motion';}}
+  try{ if(localStorage.getItem('cgbMotion')==='paused') set(true); }catch(e){}
+  if(btn) btn.addEventListener('click',function(){var on=!root.classList.contains('motion-paused');set(on);try{localStorage.setItem('cgbMotion',on?'paused':'on');}catch(e){}});
+})();
+var _reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+for (var i = 0; i < (_reduceMotion ? 0 : 20); i++) {
   var p = document.createElement('div'); p.className = 'particle';
   if (i < 5) {
     // Dollar bills
@@ -1941,7 +1985,7 @@ window.closeCoverLightbox = closeCoverLightbox;
 // FAQ ACCORDION
 document.querySelectorAll('.faq-question').forEach(function(btn){btn.addEventListener('click',function(){var item=this.closest('.faq-item'),isOpen=item.classList.contains('faq-open');document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('faq-open');i.querySelector('.faq-question').setAttribute('aria-expanded','false');});if(!isOpen){item.classList.add('faq-open');btn.setAttribute('aria-expanded','true');}});});
 
-document.addEventListener('DOMContentLoaded', function() {
+function _cgbMagInit() {
 
 // ============================================================
 // THREE.JS 3D MAGAZINE — v4 FIXED ARCHITECTURE
@@ -2233,7 +2277,7 @@ function drawPageBg(ctx, w, h, pageTitle) {
 // ---- 6 PAGES ----
 // Sticker image source (triggers build when loaded)
 // Set src before pages — data URLs decode synchronously in all major browsers
-stickerImg.src = _stickerSrc;
+if (!stickerImg.src) stickerImg.src = _stickerSrc;
 // Safety: rebuild textures if sticker loaded async
 stickerImg.onload = function() {
   if (typeof pages !== 'undefined' && typeof coverTex !== 'undefined') {
@@ -3338,7 +3382,37 @@ window.addEventListener('resize', function(){
   obs.observe(wrap);
 })();
 
-});
+}
+
+// Page canvases are drawn once, so the sticker art has to be decoded before init runs.
+function _cgbWhenSticker(cb){
+  if (!stickerImg.src) stickerImg.src = _stickerSrc;  // sticker.webp, 30 KB
+  if (stickerImg.complete) { cb(); return; }
+  var done = false, go = function(){ if (!done) { done = true; cb(); } };
+  stickerImg.addEventListener('load', go); stickerImg.addEventListener('error', go);
+  setTimeout(go, 4000);
+}
+function _cgbMagBoot(){
+  var mobile = window.matchMedia('(max-width: 768px)').matches;
+  var target = document.getElementById('magazine'), started = false;
+  function load(){
+    if (started) return; started = true;
+    // Phones get flat canvas pages and never download three.js.
+    if (mobile) { _cgbWhenSticker(_cgbMagInit); return; }
+    var s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    s.onload = function(){ _cgbWhenSticker(_cgbMagInit); };
+    document.head.appendChild(s);
+  }
+  // Build the flipbook only when it's about to scroll into view.
+  if (target && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(en){
+      for (var i = 0; i < en.length; i++) { if (en[i].isIntersecting) { io.disconnect(); load(); return; } }
+    }, {rootMargin: '1200px 0px'});
+    io.observe(target);
+  } else { load(); }
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', _cgbMagBoot); else _cgbMagBoot();
 
 })(); // end magazine setup IIFE
 </script>
@@ -3354,7 +3428,7 @@ window.addEventListener('resize', function(){
 <!-- COVER LIGHTBOX -->
 <div class="cvr-lb" id="cvrLightbox" onclick="closeCoverLightbox()" aria-modal="true" role="dialog" aria-label="Book cover full size">
   <button class="cvr-lb-close" onclick="closeCoverLightbox()" aria-label="Close">&times;</button>
-  <img class="cvr-lb-img" id="cvrLbImg" src="" alt="" onclick="event.stopPropagation()">
+  <img class="cvr-lb-img" id="cvrLbImg" alt="" onclick="event.stopPropagation()">
   <div class="cvr-lb-caption" id="cvrLbCaption"></div>
 </div>
 
